@@ -35,14 +35,17 @@
 
 | Category | Achievement |
 | :--- | :--- |
-| **Projects Delivered** | 🚀 **8 complete projects** across desktop, front-end web, full-stack Laravel, ASP.NET MVC and data/ML |
+| **Projects Delivered** | 🚀 **9 complete projects** across mobile, desktop, front-end web, full-stack Laravel, ASP.NET MVC and data/ML |
+| **Mobile Development** | 📱 Built **StudentDocs**, a **Flutter** app with **Firebase Auth**, biometric login, offline PDF reading with **SQLite** and a document moderation workflow |
+| **Multi-Client Architecture** | 🔗 Designed one **Node.js / Express** REST API on **SQL Server** that serves both the Flutter app and a **ReactJS** admin dashboard, with Student, Moderator and Admin roles |
+| **Live Demo & CI/CD** | ⚙️ Turned a mobile project into a **one-click browser demo**, built and deployed automatically to **GitHub Pages** with **GitHub Actions** |
 | **Desktop Release** | 🖥️ Packaged a Python/Tkinter cinema app into a standalone **Windows `.exe`** |
 | **API Integration** | 🔌 Integrated **TMDB** movie data and **VietQR** payment QR codes (in both SmartBen and FruitBen) |
 | **Full-stack .NET** | 🏗️ Built **FruitBen** on **ASP.NET MVC 5** with **Entity Framework 6**, a **Web API** and **ADO.NET** revenue reports |
 | **Algorithms from Scratch** | 🧮 Implemented **Apriori**, **FP-Growth** and **ECLAT** in pure Python, verified to produce identical results |
 | **Interactive Data App** | 📊 Built a **Streamlit** app for association rule mining with a speed comparison of the three algorithms |
 | **Code Quality** | 🧪 **PHPUnit** feature tests and scheduled jobs in a Laravel app |
-| **Security** | 🔐 bcrypt and **PBKDF2** password hashing, role-based admin access, server- and client-side validation |
+| **Security** | 🔐 bcrypt and **PBKDF2** password hashing, **Firebase ID token** verification, signed download URLs, role-based access, server- and client-side validation |
 ---
 
 
