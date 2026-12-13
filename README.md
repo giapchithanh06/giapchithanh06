@@ -99,6 +99,7 @@
 
 | Project | Tech Stack | Highlights | Try it |
 | :--- | :--- | :--- | :--- |
+| **[StudentDocs](https://github.com/giapchithanh06/StudentDocs-Document-Sharing-Flutter-System)** | `Flutter`, `Node.js`, `Express`, `ReactJS`, `SQL Server`, `Firebase` | Mobile app for students to share and study documents: PDF upload with moderation, search, comments, ratings, offline reading and biometric login, plus a React admin dashboard. | 🌐 [Live Demo](https://giapchithanh06.github.io/StudentDocs-Document-Sharing-Flutter-System/) |
 | **[Duo Cinema](https://github.com/giapchithanh06/CinemaTicketBooking-Management-System)** | `Python`, `Tkinter`, `TMDB API` | Desktop cinema booking & management app with QR e-tickets, revenue dashboard and a Windows `.exe` build. | ⬇️ [Download for Windows](https://github.com/giapchithanh06/CinemaTicketBooking-Management-System/archive/refs/heads/main.zip) |
 | **[Movie Ticket Booking](https://github.com/giapchithanh06/MovieTicketBooking-Management-System)** | `HTML`, `CSS`, `JS`, `Bootstrap 5` | Cinema booking website with 7-day showtimes, interactive seat map and snack combos. | 🌐 [Live Demo](https://giapchithanh06.github.io/MovieTicketBooking-Management-System/) |
 | **[FruitBen Store](https://github.com/giapchithanh06/FruitBen-Store-Management-System)** | `JavaScript`, `jQuery`, `VietQR` | Fruit e-commerce site with VietQR checkout, order tracking and an admin dashboard with revenue reports. | 🌐 [Live Demo](https://giapchithanh06.github.io/FruitBen-Store-Management-System/) |
